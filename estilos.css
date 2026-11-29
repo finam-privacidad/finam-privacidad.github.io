@@ -17,7 +17,7 @@ img{max-width:100%;display:block}
 .marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--texto);font-weight:700;font-size:1.2rem}
 .marca img{width:36px;height:36px;border-radius:9px}
 .menu{display:flex;gap:20px;font-size:.95rem}
-.menu a{color:var(--secundario);text-decoration:none}
+.menu a{color:var(--secundario);text-decoration:none;white-space:nowrap}
 .menu a:hover{color:var(--primario)}
 
 /* Portada */
@@ -126,7 +126,8 @@ details p,details ol,details ul{margin:12px 0 0;color:var(--secundario)}
 }
 @media (max-width:600px){
   .contenedor{padding:0 16px}
-  .menu{gap:14px;font-size:.9rem}
+  .cabecera{flex-wrap:wrap;gap:12px;padding:14px 0 6px}
+  .menu{width:100%;gap:8px;font-size:.95rem;justify-content:space-between;border-top:1px solid var(--linea);padding-top:10px}
   .capturas{grid-template-columns:1fr 1fr;gap:16px}
   .movil{border-width:7px;border-radius:30px}
   .funciones,.planes,.pilares,.modos{grid-template-columns:1fr}
