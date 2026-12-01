@@ -24,6 +24,9 @@ img{max-width:100%;display:block}
 .portada{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:48px 0 72px}
 .portada h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em}
 .portada h1 span{color:var(--primario)}
+.portada-movil{margin:0}
+.portada-movil figcaption{max-width:300px;margin:18px auto 0;text-align:center;color:var(--secundario);font-size:.92rem}
+.portada-movil figcaption strong{display:block;color:var(--texto,#2b2a26);font-size:1rem;margin-bottom:4px}
 .portada p.entrada{font-size:1.15rem;color:var(--secundario);margin:0 0 28px;max-width:34em}
 .acciones{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .boton{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:14px;
