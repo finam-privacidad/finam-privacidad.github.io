@@ -3,8 +3,8 @@
 // Mientras falte alguno de los dos datos, el formulario no aparece.
 (function () {
   var d = {
-    url: '', // https://xxxxxxxx.supabase.co
-    clave: '',
+    url: 'https://wmjuekgvcvhuqihixpmj.supabase.co',
+    clave: 'sb_publishable_hs94tkcd88Lw2fCUs_qIWg_05RRfA97',
     version: '2026-12-28', // fecha de la política de privacidad que se acepta al apuntarse
     idioma: 'es',
     ok: '¡Hecho! Te escribimos el día que salga.',
