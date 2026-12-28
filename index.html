@@ -34,6 +34,17 @@
         <span class="boton principal"> Muy pronto en el App Store</span>
         <a class="boton secundario" href="mailto:hola@kakun.app">Escríbenos</a>
       </div>
+      <form class="avisame" id="avisame" novalidate hidden>
+        <h2>¿Te avisamos cuando salga?</h2>
+        <p>Deja tu correo y te escribimos el día que puedas descargar Kakun. Un solo correo.</p>
+        <div class="avisame-fila">
+          <input type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" aria-label="Tu correo" placeholder="Tu correo">
+          <input class="avisame-trampa" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="boton principal" type="submit">Avisadme</button>
+        </div>
+        <p class="avisame-estado" role="status"></p>
+        <p class="nota">Solo usamos tu correo para este aviso. <a href="/privacidad/">Política de privacidad</a>.</p>
+      </form>
       <p class="nota">Para iPhone. Gratis para empezar, y Premium con 3 meses de prueba gratis.</p>
     </div>
     <figure class="portada-movil">
@@ -277,5 +288,6 @@
     </nav>
   </div>
 </footer>
+<script src="/avisame.js"></script>
 </body>
 </html>
