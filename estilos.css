@@ -158,3 +158,9 @@ details p,details ol,details ul{margin:12px 0 0;color:var(--secundario)}
 .avisame p.avisame-estado.mal{color:#a3341f}
 .avisame.hecho .avisame-fila{display:none}
 @media (max-width:820px){.avisame-fila{flex-direction:column}.avisame input[type=email]{flex:none;width:100%}}
+
+/* Plantilla «Las cuentas de casa» */
+img.hoja{width:100%;height:auto;border:1px solid var(--linea);border-radius:16px;box-shadow:var(--sombra);background:#fff}
+.portada.plantilla{align-items:start}
+.regalo{margin-top:14px}
+.regalo .boton{height:auto}

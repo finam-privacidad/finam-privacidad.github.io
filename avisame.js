@@ -15,6 +15,11 @@
   var form = document.getElementById('avisame');
   if (!d.url || !d.clave) return;
   form.hidden = false;
+  // En /plantilla/ el formulario trae su propio texto y, al apuntarse, aparece la descarga.
+  d.ok = form.dataset.ok || d.ok;
+  var regalo = document.getElementById('regalo');
+  var sinFormulario = document.getElementById('sin-formulario');
+  if (sinFormulario) sinFormulario.hidden = true;
   var estado = form.querySelector('.avisame-estado');
   var boton = form.querySelector('button');
   function decir(texto, clase) {
@@ -33,6 +38,7 @@
     function listo() {
       form.classList.add('hecho');
       decir(d.ok, 'ok');
+      if (regalo) regalo.hidden = false;
     }
     // Campo que una persona no ve: si viene relleno, es un robot.
     if (form.elements.web.value) return listo();
