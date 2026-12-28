@@ -139,3 +139,28 @@ details p,details ol,details ul{margin:12px 0 0;color:var(--secundario)}
   .funciones,.planes,.pilares,.modos{grid-template-columns:1fr}
   section{padding:48px 0}
 }
+
+/* «Avísame»: correo para saber cuándo sale la app */
+.avisame{background:var(--superficie);border:1px solid var(--linea);border-radius:20px;padding:22px 24px;margin-top:22px}
+.avisame h2{margin:0 0 4px;font-size:1.2rem;line-height:1.3}
+.avisame p{margin:0;color:var(--secundario);font-size:1rem}
+.avisame p.nota{font-size:.9rem;margin-top:10px}
+.avisame-fila{display:flex;gap:10px;margin-top:14px}
+.avisame input[type=email]{flex:1;min-width:0;height:52px;padding:0 16px;border:1px solid var(--secundario);border-radius:14px;
+  background:#fff;color:var(--texto);font:inherit}
+.avisame input[type=email]:focus-visible,.avisame .boton:focus-visible{outline:3px solid var(--primario);outline-offset:2px}
+.avisame .boton{height:52px;justify-content:center;border:0;font:inherit;font-weight:600;cursor:pointer}
+.avisame .boton:disabled{opacity:.6;cursor:default}
+.avisame-trampa{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.avisame p.avisame-estado{font-weight:600;margin-top:10px}
+.avisame p.avisame-estado:empty{display:none}
+.avisame p.avisame-estado.ok{color:var(--primario-fuerte)}
+.avisame p.avisame-estado.mal{color:#a3341f}
+.avisame.hecho .avisame-fila{display:none}
+@media (max-width:820px){.avisame-fila{flex-direction:column}.avisame input[type=email]{flex:none;width:100%}}
+
+/* Plantilla «Las cuentas de casa» */
+img.hoja{width:100%;height:auto;border:1px solid var(--linea);border-radius:16px;box-shadow:var(--sombra);background:#fff}
+.portada.plantilla{align-items:start}
+.regalo{margin-top:14px}
+.regalo .boton{height:auto}

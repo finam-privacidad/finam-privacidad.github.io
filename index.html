@@ -34,6 +34,17 @@
         <span class="boton principal"> Muy pronto en el App Store</span>
         <a class="boton secundario" href="mailto:hola@kakun.app">Escríbenos</a>
       </div>
+      <form class="avisame" id="avisame" novalidate hidden>
+        <h2>¿Te avisamos cuando salga?</h2>
+        <p>Deja tu correo y te escribimos el día que puedas descargar Kakun. Un solo correo.</p>
+        <div class="avisame-fila">
+          <input type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" aria-label="Tu correo" placeholder="Tu correo">
+          <input class="avisame-trampa" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="boton principal" type="submit">Avisadme</button>
+        </div>
+        <p class="avisame-estado" role="status"></p>
+        <p class="nota">Solo usamos tu correo para este aviso. <a href="/privacidad/">Política de privacidad</a>.</p>
+      </form>
       <p class="nota">Para iPhone. Gratis para empezar, y Premium con 1 mes de prueba gratis.</p>
     </div>
     <figure class="portada-movil">
@@ -58,6 +69,19 @@
       <div class="pilar"><span class="num">02</span><h3>Soberanía</h3><p>Que tu economía esté en tus manos, y no al revés. Tú decides qué apuntas, qué compartes y con quién. Sin bancos conectados, sin anuncios y sin nadie que decida por ti.</p></div>
       <div class="pilar"><span class="num">03</span><h3>Visión completa</h3><p>Gastos, ingresos, recibos, ahorro y límites en un mismo sitio. Ver el conjunto trae calma: menos sorpresas, menos discusiones y más tranquilidad en casa.</p></div>
       <div class="pilar"><span class="num">04</span><h3>Decisiones alineadas</h3><p>Elegir según tus principios, tus necesidades y tus objetivos. Ahorrar para lo que te ilusiona y poner límites que te cuidan. Tu economía al servicio de tu vida.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="plantilla">
+  <div class="contenedor">
+    <div class="banda">
+      <div>
+        <h2>Empieza el año con las cuentas claras</h2>
+        <p>Te regalamos «Las cuentas de casa 2027», una plantilla de Excel para saber qué entra, qué sale y en qué se va. Y si un día te cansas de la hoja, podrás pasar tus datos a Kakun.</p>
+        <p style="margin-top:18px"><a class="boton principal" href="/plantilla/">Ver la plantilla gratis</a></p>
+      </div>
+      <a href="/plantilla/"><img class="hoja" src="/img/plantilla-resumen.jpg" alt="Resumen del año en la plantilla, con ingresos y gastos de cada mes" loading="lazy" width="1765" height="855"></a>
     </div>
   </div>
 </section>
@@ -271,11 +295,13 @@
   <div class="contenedor">
     <span>© 2026 Kakun</span>
     <nav>
+      <a href="/plantilla/">Plantilla 2027</a>
       <a href="/soporte/">Soporte</a>
       <a href="/privacidad/">Privacidad</a>
       <a href="mailto:hola@kakun.app">hola@kakun.app</a>
     </nav>
   </div>
 </footer>
+<script src="/avisame.js"></script>
 </body>
 </html>
