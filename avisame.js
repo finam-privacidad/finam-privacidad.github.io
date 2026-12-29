@@ -5,7 +5,7 @@
   var d = {
     url: 'https://wmjuekgvcvhuqihixpmj.supabase.co',
     clave: 'sb_publishable_hs94tkcd88Lw2fCUs_qIWg_05RRfA97',
-    version: '2026-12-28', // fecha de la política de privacidad que se acepta al apuntarse
+    version: '2026-12-30', // fecha de la política de privacidad que se acepta al apuntarse
     idioma: 'es',
     ok: '¡Hecho! Te escribimos el día que salga.',
     mal: 'Revisa el correo: parece que falta algo.',
