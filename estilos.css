@@ -164,3 +164,7 @@ img.hoja{width:100%;height:auto;border:1px solid var(--linea);border-radius:16px
 .portada.plantilla{align-items:start}
 .regalo{margin-top:14px}
 .regalo .boton{height:auto}
+
+.plataformas{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.plataformas span{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--suave);color:var(--primario-fuerte);font-weight:600;font-size:.9rem}
+.plataformas .pronto{background:#fff;border:1px dashed var(--primario);color:var(--primario)}
