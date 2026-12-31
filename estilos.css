@@ -133,7 +133,8 @@ details p,details ol,details ul{margin:12px 0 0;color:var(--secundario)}
 @media (max-width:600px){
   .contenedor{padding:0 16px}
   .cabecera{flex-wrap:wrap;gap:12px;padding:14px 0 6px}
-  .menu{width:100%;gap:8px;font-size:.95rem;justify-content:space-between;border-top:1px solid var(--linea);padding-top:10px}
+  .menu{width:100%;gap:0 20px;flex-wrap:wrap;font-size:.95rem;border-top:1px solid var(--linea);padding-top:10px}
+  .menu a{padding:9px 0}
   .capturas{grid-template-columns:1fr 1fr;gap:16px}
   .movil{border-width:7px;border-radius:30px}
   .funciones,.planes,.pilares,.modos{grid-template-columns:1fr}
